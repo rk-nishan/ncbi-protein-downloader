@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncbi-protein-downloader"
+version = "0.1.0"
+description = "Batch download complete protein FASTA records from NCBI Protein using reusable Entrez query files."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "Contributors" }
+]
+keywords = [
+  "bioinformatics",
+  "ncbi",
+  "entrez",
+  "protein",
+  "fasta",
+  "refseq"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Bio-Informatics"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rk-nishan/ncbi-protein-downloader"
+Issues = "https://github.com/rk-nishan/ncbi-protein-downloader/issues"
+
+[project.scripts]
+ncbi-protein-downloader = "ncbi_protein_downloader:main"
+
+[tool.setuptools]
+py-modules = ["ncbi_protein_downloader"]

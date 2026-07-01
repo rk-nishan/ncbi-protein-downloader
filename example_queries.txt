@@ -1,0 +1,14 @@
+# Format:
+# name | output_folder | NCBI Protein database query
+#
+# Keep one download job per line.
+# Lines starting with # are ignored.
+#
+# The script will save:
+# - FASTA file inside the output_folder
+# - manifest.json inside the output_folder
+# - report.csv inside the output_folder
+
+bundibugyo_gp | downloads/bundibugyo_gp | (txid565995[Organism:exp]) AND (glycoprotein[Title] OR "GP"[Title] OR "envelope glycoprotein"[Title] OR "spike glycoprotein"[Title]) AND (600:700[SLEN])
+
+bundibugyo_sgp | downloads/bundibugyo_sgp | (txid565995[Organism:exp]) AND ("small secreted glycoprotein"[Title] OR "sGP"[Title]) AND (330:400[SLEN])
